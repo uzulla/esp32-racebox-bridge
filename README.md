@@ -72,7 +72,7 @@ The session number counts up per boot (kept in NVS). Flushed every second.
   initialises SPI2 with the TF pins and routes its clock/MOSI to the LCD pins (GPIO1/2) too; each device only reacts
   to its own CS. Board v2 wires the TF slot differently and is not supported.
 
-Logs can be played back on a map with [`log-viewer/`](log-viewer/README.md).
+Logs can be played back on a map with [circuit-log-viewer](https://github.com/uzulla/circuit-log-viewer) (the log viewer, now a separate repository).
 
 ### Soft AP
 
